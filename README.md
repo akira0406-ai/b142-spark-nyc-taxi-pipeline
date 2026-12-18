@@ -6,8 +6,8 @@ integrates them with taxi zone names, saves curated Parquet, and produces
 Spark SQL analytics and charts.
 
 - **Report:** PDF submitted on Canvas (under 3,000 words, Harvard referencing)
-- **Video demonstration (3–5 min):** [VIDEO LINK TO ADD]
-- **Repository:** [REPO LINK TO ADD]
+- **Video demonstration (3–5 min):** https://drive.google.com/file/d/1krFx9ZrkaMWUcrGBq0ggyvt7Y5jT-TDn/view?usp=sharing
+- **Repository:** https://github.com/akira0406-ai/b142-spark-nyc-taxi-pipeline
 
 ## Dataset
 
