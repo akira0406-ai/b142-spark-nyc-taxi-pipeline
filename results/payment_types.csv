@@ -1,0 +1,6 @@
+payment_type_name,trips,share_pct,avg_total,avg_tip_recorded
+Credit card,7108518,78.09,28.44,4.2
+Cash,1259503,13.84,23.94,0.0
+Flex fare,629395,6.91,24.84,1.07
+Dispute,74269,0.82,25.71,0.02
+No charge,31673,0.35,22.96,0.01

@@ -1,0 +1,35 @@
+{
+  "spark_version": "4.1.4",
+  "months": [
+    "2024-01",
+    "2024-02",
+    "2024-03"
+  ],
+  "quality": {
+    "raw_rows": 9554778,
+    "missing_key_fields": 0,
+    "pickup_in_period": 21,
+    "positive_duration": 8904,
+    "plausible_distance": 216016,
+    "plausible_passengers": 106030,
+    "non_negative_money": 138200,
+    "known_payment_type": 0,
+    "missing_passenger_count": 751962,
+    "missing_rate_code": 751962
+  },
+  "cleaning_rules": {
+    "missing_key_fields": "pickup/dropoff time and both location IDs present",
+    "pickup_in_period": "pickup between 2024-01-01 and 2024-04-01 (files contain stray out-of-period rows)",
+    "positive_duration": "dropoff after pickup, duration at most 180 minutes",
+    "plausible_distance": "0 < trip_distance <= 100 miles",
+    "plausible_passengers": "passenger_count between 1 and 6 when present",
+    "non_negative_money": "fare_amount >= 0, tip_amount >= 0, total_amount > 0",
+    "known_payment_type": "payment_type between 0 and 6 (0 = flex fare in TLC dictionary)"
+  },
+  "curated_rows": 9103358,
+  "rows_removed": 451420,
+  "rows_removed_pct": 4.725,
+  "unmatched_pickup_zone_rows": 0,
+  "zone_lookup_rows": 265,
+  "runtime_seconds": 32.7
+}
